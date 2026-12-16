@@ -4,7 +4,7 @@
 
 <div align="center">
 
-🏆 **Frontend Software Engineer** | 🎓 [Faculty of Computers & Informatics](http://suez.edu.eg/ar/%d9%83%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa/) @ Suez Canal University
+🗺️ **GIS Developer** & 🛠️ **Frontend Software Engineer** | 🎓 [Faculty of Computers & Informatics](http://suez.edu.eg/ar/%d9%83%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa/) @ Suez Canal University
 
 🌐 **[View My Portfolio](https://yousef-gaber-portfolio.vercel.app/)**
 
@@ -18,12 +18,12 @@
 
 ## 👨‍💻 About Me:
 
-Frontend Software Engineer and Computer Science graduate combining strong algorithmic precision from competitive programming with modern web technologies. Specialized in building responsive, scalable, and user-centric web applications. Seeking to leverage problem-solving expertise and technical skills to contribute to innovative frontend projects.
+GIS Developer and Frontend Software Engineer combining strong algorithmic precision from competitive programming with modern web and geospatial technologies. Specialized in building interactive web mapping applications, spatial APIs, and responsive, user-centric software solutions.
 
+- 🗺️ **GIS & Spatial Development:** Developing interactive web mapping applications and spatial REST APIs using ArcGIS Maps SDK for JavaScript, C# ASP.NET Web API, QGIS, and GeoJSON/EsriJSON workflows.
 - 🌐 **Web Development:** Building modern, responsive front-end applications using React, Next.js, Tailwind CSS, and JavaScript.
-- 🧠 **Computer Science Fundamentals:** Strong foundation in OOP, Data Structures, Algorithms, and Core Concepts.
+- 🧠 **Computer Science Fundamentals:** Strong foundation in OOP, Data Structures, Algorithms, and Spatial Analysis Concepts.
 - 🏆 **Competitive Programming:** Translating high problem-solving efficiency and algorithmic logic into clean, optimized code.
-- 🔍 **Problem Solving:** Passionate about tackling complex challenges and writing high-performance software.
 
 ---
 
@@ -46,32 +46,47 @@ Frontend Software Engineer and Computer Science graduate combining strong algori
 
 ### 💻 Programming Languages
 <p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-0078D4?style=flat-square&logo=cplusplus&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="24" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" />
 </p>
 
-### 🌐 Frontend & Web Technologies
+### 🗺️ GIS & Geospatial Technologies
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="24" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/ArcGIS%20Maps%20SDK-0079C1?style=flat-square&logo=esri&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/ArcGIS%20Pro%20%2F%20Desktop-2C7AC3?style=flat-square&logo=esri&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/GeoJSON%20%2F%20EsriJSON-0EA5E9?style=flat-square" height="24" />
+  <img src="https://img.shields.io/badge/Spatial%20APIs-0284C7?style=flat-square" height="24" />
+</p>
+
+### 🌐 Web & Backend Technologies
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="24" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/PIXI.js-FF0000?style=flat-square" height="24" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" height="24" />
 </p>
 
 ### 🛠️ Tools & Workflow
 <p>
   <img src="https://img.shields.io/badge/Git-F97316?style=flat-square&logo=git&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" height="24" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=flat-square&logo=githubactions&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps%20%2F%20TFS-0078D7?style=flat-square&logo=azuredevops&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" height="24" />
 </p>
 
 ### 🧠 Core Skills
 <p>
+  <img src="https://img.shields.io/badge/Spatial%20Analysis-16A34A?style=flat-square" height="24" />
+  <img src="https://img.shields.io/badge/Coordinate%20Systems%20(UTM)-0D9488?style=flat-square" height="24" />
   <img src="https://img.shields.io/badge/OOP-0284C7?style=flat-square" height="24" />
   <img src="https://img.shields.io/badge/Algorithms-10B981?style=flat-square" height="24" />
   <img src="https://img.shields.io/badge/Data%20Structures-0891B2?style=flat-square" height="24" />

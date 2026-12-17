@@ -20,7 +20,7 @@
 
 GIS Developer and Frontend Software Engineer combining strong algorithmic precision from competitive programming with modern web and geospatial technologies. Specialized in building interactive web mapping applications, spatial APIs, and responsive, user-centric software solutions.
 
-- 🗺️ **GIS & Spatial Development:** Developing interactive web mapping applications and spatial REST APIs using ArcGIS Maps SDK for JavaScript, C# ASP.NET Web API, QGIS, and GeoJSON/EsriJSON workflows.
+- 🗺️ **GIS Development:** Developing interactive web mapping applications and spatial REST APIs using ArcGIS Maps SDK for JavaScript, C# ASP.NET Web API, QGIS, and GeoJSON/EsriJSON workflows.
 - 🌐 **Web Development:** Building modern, responsive front-end applications using React, Next.js, Tailwind CSS, and JavaScript.
 - 🧠 **Computer Science Fundamentals:** Strong foundation in OOP, Data Structures, Algorithms, and Spatial Analysis Concepts.
 - 🏆 **Competitive Programming:** Translating high problem-solving efficiency and algorithmic logic into clean, optimized code.
@@ -52,7 +52,7 @@ GIS Developer and Frontend Software Engineer combining strong algorithmic precis
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="24" />
 </p>
 
-### 🗺️ GIS & Geospatial Technologies
+### 🗺️ GIS Technologies
 <p>
   <img src="https://img.shields.io/badge/ArcGIS%20Maps%20SDK-0079C1?style=flat-square&logo=esri&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/ArcGIS%20Pro%20%2F%20Desktop-2C7AC3?style=flat-square&logo=esri&logoColor=white" height="24" />
@@ -61,7 +61,7 @@ GIS Developer and Frontend Software Engineer combining strong algorithmic precis
   <img src="https://img.shields.io/badge/Spatial%20APIs-0284C7?style=flat-square" height="24" />
 </p>
 
-### 🌐 Web & Backend Technologies
+### 🌐 Web Development
 <p>
   <img src="https://img.shields.io/badge/ASP.NET%20Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" height="24" />
